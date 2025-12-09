@@ -1,0 +1,137 @@
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+    direction: rtl; /* لجعل المحتوى عربي */
+}
+
+/* NAVBAR */
+ul {
+    position: absolute;
+    top: 20px;
+    right: 50%;
+    transform: translateX(50%);
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 12px 25px;
+    border-radius: 40px;
+    backdrop-filter: blur(6px);
+}
+
+ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+ul li a:hover {
+    color: #ff3b91;
+}
+
+/* UNIVERSE SECTION */
+.universe {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background Video */
+.bg-video {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -3;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top right, #001d5e88, #7b00ff66);
+    mix-blend-mode: overlay;
+    z-index: -2;
+}
+
+/* Content */
+.content {
+    text-align: center;
+    max-width: 700px;
+    padding: 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.title {
+    font-family: "Lora", serif;
+    font-size: 4rem;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 15px 50px;
+    font-size: 1.2rem;
+    background: linear-gradient(135deg, #ff006e, #ff3b91);
+    color: white;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-weight: 700;
+    box-shadow: 0 8px 25px #ff3b9160;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px #ff3b9188;
+}
+
+/* Social Links */
+.social {
+    margin-top: 35px;
+}
+
+.social a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ffffffdd;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
